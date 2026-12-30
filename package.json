@@ -1,0 +1,27 @@
+{
+  "name": "lockverse-emi-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lockverse — Swiss-Modular EMI Device Locker Platform (MERN + Tailwind CSS)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install",
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "start": "npm --prefix server start"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.1.0"
+  }
+}
