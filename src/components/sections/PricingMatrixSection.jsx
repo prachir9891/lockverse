@@ -31,7 +31,7 @@ export function PricingMatrixSection({ plans, onOpenContact }) {
             </h2>
           </div>
 
-          <div className="inline-flex rounded-2xl bg-carbon p-1.5 shadow-carbon">
+          <div className="inline-flex flex-wrap rounded-2xl bg-carbon p-1.5 shadow-carbon gap-1">
             {TIERS.map((t) => (
               <button
                 key={t.id}

@@ -17,6 +17,24 @@ export const api = {
   getPlans: () => request("/plans"),
   getFaqs: () => request("/faqs"),
   getPosts: () => request("/posts"),
-  createInquiry: (body) =>
-    request("/inquiries", { method: "POST", body: JSON.stringify(body) })
+  createInquiry: async (body) => {
+    try {
+      return await request("/inquiries", {
+        method: "POST",
+        body: JSON.stringify(body)
+      });
+    } catch (err) {
+      if (!import.meta.env.VITE_API_URL) {
+        try {
+          const existing = JSON.parse(localStorage.getItem("lockverse_inquiries") || "[]");
+          existing.push({ ...body, savedAt: new Date().toISOString() });
+          localStorage.setItem("lockverse_inquiries", JSON.stringify(existing));
+        } catch {
+          // Ignore storage quota / private mode restrictions
+        }
+        return { ok: true, offline: true, data: body };
+      }
+      throw err;
+    }
+  }
 };
