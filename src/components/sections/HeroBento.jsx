@@ -44,10 +44,10 @@ export function HeroBento({ onOpenContact }) {
   };
 
   return (
-    <section className="pt-6 pb-8 dot-grid min-h-[calc(100svh-76px)] flex items-stretch border-b border-stoneLine">
-      <div className="bento-gut grid grid-cols-1 lg:grid-cols-[1.12fr_0.88fr] gap-8 lg:gap-12 items-stretch">
+    <section className="py-5 lg:py-7 dot-grid flex items-stretch border-b border-stoneLine">
+      <div className="bento-gut grid grid-cols-1 lg:grid-cols-[1.12fr_0.88fr] gap-6 lg:gap-10 items-center">
         {/* Left Clean Hero Content (no outer card) */}
-        <div className="py-5 sm:py-8 flex flex-col justify-between gap-10">
+        <div className="py-2 sm:py-3 flex flex-col justify-between gap-6">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-2 rounded-full bg-cobalt-soft border border-cobalt/20 px-3.5 py-1.5 font-mono text-[11px] font-bold uppercase tracking-widest text-cobalt">
               <span className="h-2 w-2 rounded-full bg-lime border border-carbon" />
@@ -58,20 +58,20 @@ export function HeroBento({ onOpenContact }) {
             </span>
           </div>
 
-          <div className="my-auto py-4">
-            <h1 className="text-[clamp(40px,5.2vw,74px)] font-bold leading-[1.0] text-carbon max-w-[11em]">
+          <div className="my-auto py-1">
+            <h1 className="text-[clamp(34px,4.2vw,58px)] font-bold leading-[1.03] text-carbon max-w-[12em]">
               Lock financed assets. Zero guesswork.
             </h1>
 
-            <p className="mt-6 max-w-xl text-base sm:text-xl text-carbon/70 leading-relaxed">
+            <p className="mt-4 max-w-lg text-sm sm:text-base lg:text-lg text-carbon/70 leading-relaxed">
               Remind on time, lock on missed EMI, and unlock on payment across phones, TVs, and EV scooters.
             </p>
 
-            <div className="mt-9 flex flex-wrap items-center gap-4">
+            <div className="mt-6 flex flex-wrap items-center gap-3.5">
               <button
                 type="button"
                 onClick={() => onOpenContact("Android Keys")}
-                className="btn-carbon inline-flex h-12 items-center gap-2.5 rounded-xl px-5 text-sm sm:text-base font-bold transition active:translate-y-px"
+                className="btn-carbon inline-flex h-11 items-center gap-2 rounded-xl px-5 text-sm font-bold transition active:translate-y-px"
               >
                 <KeyGlyph className="w-5 h-5" />
                 <span>Start Issuing Keys</span>
@@ -79,7 +79,7 @@ export function HeroBento({ onOpenContact }) {
 
               <a
                 href="#device-lab"
-                className="inline-flex h-12 items-center gap-2 rounded-xl bg-cobalt-soft border border-cobalt/20 px-5 text-sm sm:text-base font-bold text-cobalt hover:bg-cobalt hover:text-white transition"
+                className="inline-flex h-11 items-center gap-2 rounded-xl bg-cobalt-soft border border-cobalt/20 px-5 text-sm font-bold text-cobalt hover:bg-cobalt hover:text-white transition"
               >
                 <span>Open Device Lab</span>
                 <ArrowDown className="w-4 h-4" />
@@ -88,14 +88,14 @@ export function HeroBento({ onOpenContact }) {
           </div>
 
           {/* Clean Telemetry Strip */}
-          <div className="grid grid-cols-3 gap-2 sm:gap-4 pt-6 border-t border-stoneLine">
+          <div className="grid grid-cols-3 gap-2 sm:gap-3.5 pt-4 border-t border-stoneLine">
             {[
               { v: "0.8s", l: "Cloud Lock" },
               { v: "30s", l: "QR Enroll" },
               { v: "0 km/h", l: "EV Safe-Lock" }
             ].map((stat) => (
-              <div key={stat.l} className="rounded-2xl bg-white px-2.5 sm:px-4 py-3 border border-stoneLine">
-                <span className="block font-mono text-lg sm:text-2xl lg:text-3xl font-bold text-cobalt">
+              <div key={stat.l} className="rounded-2xl bg-white px-3 sm:px-4 py-2.5 border border-stoneLine">
+                <span className="block font-mono text-lg sm:text-2xl font-bold text-cobalt">
                   {stat.v}
                 </span>
                 <span className="block text-[11px] sm:text-xs font-bold text-carbon/65 mt-0.5">{stat.l}</span>
@@ -105,7 +105,7 @@ export function HeroBento({ onOpenContact }) {
         </div>
 
         {/* Right Compact Interactive Multi-Device Workbench */}
-        <div className="rounded-[26px] border border-cobalt/35 bg-carbon p-5 sm:p-6 text-white shadow-bento flex flex-col justify-between dot-grid-dark">
+        <div className="rounded-[24px] border border-cobalt/35 bg-carbon p-4 sm:p-5 text-white shadow-bento flex flex-col justify-between dot-grid-dark">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="inline-flex rounded-xl bg-carbon-card p-1 border border-white/10">
               {[
@@ -157,9 +157,9 @@ export function HeroBento({ onOpenContact }) {
           </div>
 
           {/* Device Stage */}
-          <div className="my-auto py-4 flex items-center justify-center">
+          <div className="my-auto py-3 flex items-center justify-center">
             {deviceTab === "phone" && (
-              <div className="w-[224px] sm:w-[254px] max-w-full aspect-[1/1.9] rounded-[36px] border-[6px] sm:border-[7px] border-carbon-soft bg-[#0E183A] p-3 sm:p-3.5 flex flex-col justify-between shadow-2xl">
+              <div className="w-[205px] sm:w-[224px] max-w-full aspect-[1/1.76] rounded-[32px] border-[5px] sm:border-[6px] border-carbon-soft bg-[#0E183A] p-2.5 sm:p-3 flex flex-col justify-between shadow-2xl">
                 <div className="flex items-center justify-between font-mono text-[10px] text-white/70 px-1">
                   <span>10:41</span>
                   <span className="h-3 w-12 rounded-full bg-carbon-card" />
